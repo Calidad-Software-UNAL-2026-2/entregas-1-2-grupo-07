@@ -32,7 +32,7 @@
 
 ## Proceso: Verificación y Validación
 
-- **Entradas:** Sistema integrado, criterios de aceptación de los 54 RF y umbrales de los 17 RNF (`[RNF-01]` a `[RNF-17]`).
+- **Entradas:** Sistema integrado, criterios de aceptación de los 52 RF y umbrales de los 17 RNF (`[RNF-01]` a `[RNF-17]`).
 - **Actividades:** Ejecutar pruebas funcionales de extremo a extremo, pruebas de carga y rendimiento (tiempos de respuesta y concurrencia), pruebas de seguridad (MFA y cifrado), validación de modo *offline* QR y pruebas de usabilidad (SUS ≥ 80) y accesibilidad (WCAG 2.1).
 - **Salidas:** Reporte consolidado de pruebas, registro de defectos corregidos y acta de validación del prototipo funcional.
 - **Recursos:** Plan y casos de prueba, herramientas de pruebas de rendimiento/carga, dispositivos móviles para pruebas de campo QR, encuestas SUS.
